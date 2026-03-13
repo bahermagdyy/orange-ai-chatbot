@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+*.zip
+neo4j-community*
+neo4j_bot/neo4j-community*
+data/
